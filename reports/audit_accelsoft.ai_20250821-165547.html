@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Audit Report – https://accelsoft.ai</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+ body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; margin: 24px; }
+ header { display:flex; justify-content:space-between; align-items:center; }
+ .score { font-size: 28px; font-weight: 700; }
+ section { margin-top: 24px; padding: 16px; border: 1px solid #eee; border-radius: 12px; }
+ pre { white-space: pre-wrap; word-break: break-word; background:#fafafa; padding:12px; border-radius:8px; }
+ .pill { display:inline-block; padding:6px 10px; border-radius:999px; background:#f1f5f9; font-weight:600 }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="pill">Website Audit Report</div>
+    <h1>https://accelsoft.ai</h1>
+    <div>Generated: 2025-08-21T16:55:47.197410Z</div>
+  </div>
+  <div class="score">82 – 🟡 Good</div>
+</header>
+
+
+        <section>
+            <h2>Security</h2>
+            <pre>{
+  &quot;score&quot;: 60,
+  &quot;https&quot;: {
+    &quot;uses_https&quot;: true,
+    &quot;redirected_to_https&quot;: false
+  },
+  &quot;security_headers&quot;: {
+    &quot;present&quot;: {},
+    &quot;missing&quot;: [
+      &quot;Strict-Transport-Security&quot;,
+      &quot;Content-Security-Policy&quot;,
+      &quot;X-Frame-Options&quot;,
+      &quot;X-Content-Type-Options&quot;,
+      &quot;Referrer-Policy&quot;,
+      &quot;Permissions-Policy&quot;
+    ]
+  },
+  &quot;cookies&quot;: {
+    &quot;cookies_detected&quot;: false,
+    &quot;issues&quot;: []
+  },
+  &quot;outdated_libraries&quot;: [],
+  &quot;forms_issues&quot;: [],
+  &quot;server_header_leak&quot;: &quot;cloudflare&quot;
+}</pre>
+        </section>
+        
+
+        <section>
+            <h2>Performance</h2>
+            <pre>{
+  &quot;score&quot;: 100,
+  &quot;ttfb_seconds&quot;: 0.699128,
+  &quot;html_bytes&quot;: 489982,
+  &quot;total_assets_bytes_known&quot;: 378333,
+  &quot;assets_count&quot;: 79,
+  &quot;external_assets_count&quot;: 5,
+  &quot;uses_compression&quot;: true,
+  &quot;cache_control&quot;: &quot;public, max-age=2678400&quot;,
+  &quot;etag&quot;: false,
+  &quot;large_assets_over_1mb&quot;: [],
+  &quot;broken_internal_links_checked&quot;: 30,
+  &quot;broken_internal_links&quot;: []
+}</pre>
+        </section>
+        
+
+        <section>
+            <h2>SEO</h2>
+            <pre>{
+  &quot;score&quot;: 85,
+  &quot;meta&quot;: {
+    &quot;title&quot;: &quot;AccelSoft&quot;,
+    &quot;meta_description&quot;: &quot;&quot;,
+    &quot;canonical&quot;: &quot;https://accelsoft.ai/&quot;,
+    &quot;robots_meta&quot;: &quot;max-image-preview:large&quot;,
+    &quot;h1_count&quot;: 1,
+    &quot;open_graph_present&quot;: false
+  },
+  &quot;robots_sitemap&quot;: {
+    &quot;robots_url&quot;: &quot;https://accelsoft.ai/robots.txt&quot;,
+    &quot;robots_present&quot;: true,
+    &quot;sitemap_url&quot;: &quot;https://accelsoft.ai/wp-sitemap.xml&quot;,
+    &quot;sitemap_present&quot;: true
+  },
+  &quot;issues&quot;: [
+    &quot;Title length 9 (should be 10-70)&quot;,
+    &quot;Missing meta description&quot;
+  ],
+  &quot;broken_links_checked&quot;: 30,
+  &quot;broken_links&quot;: []
+}</pre>
+        </section>
+        
+
+        <section>
+            <h2>Accessibility</h2>
+            <pre>{
+  &quot;score&quot;: 94,
+  &quot;issues&quot;: [
+    &quot;32 image(s) missing alt text&quot;
+  ],
+  &quot;counts&quot;: {
+    &quot;images_total&quot;: 32,
+    &quot;images_missing_alt&quot;: 32,
+    &quot;inputs_total&quot;: 4,
+    &quot;inputs_unlabeled&quot;: 0
+  }
+}</pre>
+        </section>
+        
+
+<footer style="margin-top:32px;color:#555">
+  <p>Note: This is a passive audit. Always test only with permission.</p>
+</footer>
+</body>
+</html>
